@@ -1,5 +1,5 @@
 # Mon Premier Projet
 
-Bienvnue sur ce projet de demonstation.
+Bienvenue sur ce projet de démonstration.
 
-Ce projet sert a apprender GitHub.
+Ce projet sert à apprendre GitHub.
